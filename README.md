@@ -22,7 +22,7 @@ Hello! I'm **Aman Rai** from Bihar. I have a strong foundation in modern Web tec
 - 🔭 Currently working on **cutting-edge Technology.**
 - 🌱 Journeying into the **M/P/F E R N Development.**
 - 👨‍💻 Explore my portfolio: [amanrai.vercel.app](https://amanrai.vercel.app)
-- 📫 Drop a message: **amrai858109@gmail.com**
+- 📫 Drop a message: **amrai858109@gmail.com** **+91 8581091274**
 
 ---
 
