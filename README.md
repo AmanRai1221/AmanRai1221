@@ -56,6 +56,8 @@ Here are some of the key platforms I've architected and deployed:
 | 📚 **VidyaLibrary** (E-Book Library & Learning) | [vidyalibrary.vercel.app](https://vidyalibrary.vercel.app) |
 | 👨‍💼 **Personal Portfolio** (My Professional Identity) | [amanrai.vercel.app](https://amanrai.vercel.app) |
 | ✈️ **AiroIndia** (Premium Aviation/Drone Services) | [airoindia.net](https://airoindia.net) |
+| 🏏 **ASL T20 Cricket League Season 1** (Cricket Tournament Platform) | [aslt20league.in](https://aslt20league.in) |
+| 🌿 **Laxmi Ganapathi Organics** (Organic Products Platform) | [laxmiganapathiorganics.com](https://laxmiganapathiorganics.com) |
 | 🕵️ **CrimeX Intelligence** (Intelligence Security Agency) | [crimexintelligence.in](https://crimexintelligence.in) |
 | 🛠️ **ToolBox** (All-in-one Digital Utility Suite) | [toolboxs.vercel.app](https://toolboxs.vercel.app) |
 | 🛡️ **CyberShakti Foundation** (NGO Initiative Platform) | [cybershaktifoundation.org](https://cybershaktifoundation.org) |
